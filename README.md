@@ -14,12 +14,12 @@ A quadcopter that flies to measuring points and records the **CO2 concentration*
 - **Budget:** 350 EUR
 
 ## Repositories
-| Repository | What is in it |
-|---|---|
-| [mechanical](https://github.com/AkeinYahampath/mechanical) | Frame, CAD models and mechanical design |
-| [electronics](https://github.com/AkeinYahampath/electronics) | Wiring diagram, parts list, weight and flight time calculations, ESP32 CO2 sensor code, safety checklist |
-| [software](https://github.com/AkeinYahampath/software) | Flight setup, simulation and CO2 data processing |
-| docs (this repository) | Project overview and documentation |
+| Repository | Team | What is in it |
+|---|---|---|
+| [mechanical](https://github.com/AkeinYahampath/mechanical) | Team A: Mechanical | Frame, electronics compartment and CAD models (Onshape) |
+| [electronics](https://github.com/AkeinYahampath/electronics) | Team B: Electronics | Wiring diagram, parts list, weight and flight time calculations, ESP32 CO2 sensor code, safety checklist |
+| [software](https://github.com/AkeinYahampath/software) | Team C: Simulation & Control | ArduPilot simulation, Mission Planner, flight practice |
+| docs (this repository) | All | Project overview and documentation |
 
 ## Timeline
 | Phase | Dates | Goal |
@@ -27,5 +27,11 @@ A quadcopter that flies to measuring points and records the **CO2 concentration*
 | 1. Digital twin | November – 18 December 2026 | Design, simulation, parts selection |
 | 2. Build and test | 11 – 31 January 2027 | Build the drone, test it and measure CO2 |
 
-## Team
-Young Engineers Club at HSBI, 13 members in teams for mechanics, electronics and software.
+## Teams
+| Team | Coordinator | Members |
+|---|---|---|
+| A: Mechanical | Momen Sharief | Isaac Arthur, Yara Ajak, Maha Huseiny |
+| B: Electronics | Akein Yahampath | Athul, Nigel, Tapiwa |
+| C: Simulation & Control | Habiba Darshwin | Ryan Fernando |
+
+Each team posts a weekly progress report before the Thursday review.
